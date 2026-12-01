@@ -88,3 +88,13 @@ VAR AllEmployees =
     )
 RETURN
 DIVIDE([Total Employees], AllEmployees, 0)
+```
+---
+## Repository & Links
+* **Project Repository:** [HR-Analytics-Attrition-PayEquity](https://github.com/Mahmoudnadr122/HR-Analytics-Attrition-PayEquity/tree/main)
+* **LinkedIn:** [www.linkedin.com/in/mahmoud-al-sharqwai](https://www.linkedin.com/in/mahmoud-al-sharqwai)
+* **GitHub:** [https://github.com/Mahmoudnadr122](https://github.com/Mahmoudnadr122)
+* **LeetCode:** [https://leetcode.com/u/EaNRsJ6qYN/](https://leetcode.com/u/EaNRsJ6qYN/)
+* **Portfolio (JournoPortfolio):** [https://mahmoudal-sharqwai.journoportfolio.com/](https://mahmoudal-sharqwai.journoportfolio.com/)
+* **Portfolio (Vercel):** [https://mahmoudal-sharqwaiportfoli.vercel.app/](https://mahmoudal-sharqwaiportfoli.vercel.app/)
+* **Upwork:** [https://www.upwork.com/freelancers/~010664adae77ee40f3](https://www.upwork.com/freelancers/~010664adae77ee40f3)
